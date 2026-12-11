@@ -2,7 +2,7 @@
 
 **Ten forecasting methods, statistical and machine learning, tested on intermittent demand of 100 pharmacy products.** Gradient boosting was most accurate (RMSSE 0.68). The simple statistical method ADIDA (0.82) matched a neural network and SVR. Four methods were worse than a naive forecast. *Method family does not decide, the data does.*
 
-Seminar paper by Luc Becker, University of Würzburg, Chair of Logistics and Quantitative Methods, September 2021. Archival snapshot: the code is the 2021 Colab version and is not meant to be re-run as is. **The dataset is not included** (see [data/README.md](data/README.md)).
+Seminar paper by Luc Becker, University of Würzburg, Chair of Logistics and Quantitative Methods, September 2021 (grade 1.3 on the German scale, where 1.0 is the best). Archival snapshot: the code is the 2021 Colab version and is not meant to be re-run as is. **The dataset is not included** (see [data/README.md](data/README.md)).
 
 ## Abstract
 
