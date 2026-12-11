@@ -29,9 +29,9 @@ for s in ("top", "right"):
     ax.spines[s].set_visible(False)
 ax.text(0.0, 2.25, "Machine learning", color=ML, weight="bold", fontsize=10.5)
 ax.text(0.0, 2.0, "Statistical", color=STAT, weight="bold", fontsize=10.5)
-fig.text(0.01, 0.965, "Gradient boosting is most accurate; the simple ADIDA matches MLP and SVR",
+fig.text(0.01, 0.965, "The method family does not decide: both sides of the naive forecast",
          fontsize=12.5, weight="bold", va="top")
-fig.text(0.01, 0.905, "Mean RMSSE per forecasting method, 100 intermittent pharmacy products.\n"
+fig.text(0.01, 0.905, "Mean RMSSE per method, 100 intermittent pharmacy products. GBT is best; ADIDA matches MLP and SVR;\n"
          "SES, iMAPA, MA-opt and KNN are worse than the naive forecast (RMSSE above 1).",
          fontsize=9.5, color=GREY, va="top")
 fig.text(0.01, 0.01, SOURCE, fontsize=7.5, color="#888888")
